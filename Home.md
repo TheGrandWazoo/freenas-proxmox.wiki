@@ -1,1 +1,1 @@
-Welcome to the Proxmox VE using ZFS over iSCSI to FreeNAS API's wiki!
+Welcome to the ZFS over iSCSI FreeNAS API's for Proxmox VE wiki!
