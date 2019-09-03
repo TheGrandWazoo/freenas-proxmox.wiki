@@ -22,7 +22,7 @@ Just do your regular upgrade via apt to your system.
 apt [full|dist]-upgrade
 ```
 
-You can also do one of the following to trigger the process on and existing install.
+You can also do one of the following to trigger the process on an existing install not waiting for any Proxmox VE upgrades.
 
 On Proxmox 5
 ```bash
