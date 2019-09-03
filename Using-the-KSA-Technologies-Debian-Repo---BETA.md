@@ -35,6 +35,8 @@ apt reinstall pve-manager pve-docs libpve-storage-perl
 
 Again, thank you for our support.
 
+If you have any issues, please report them in the 'issues' section.
+
 
 
 
