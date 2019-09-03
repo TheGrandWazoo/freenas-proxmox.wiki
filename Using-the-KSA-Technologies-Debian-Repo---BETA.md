@@ -18,6 +18,9 @@ apt install freenas-proxmox
 ```
 
 Just do your regular upgrade via apt to your system.
+```bash
+apt [full|dist]-upgrade
+```
 
 You can also do one of the following to trigger the process on and existing install.
 
