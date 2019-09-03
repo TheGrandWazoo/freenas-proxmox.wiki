@@ -1,6 +1,6 @@
 ### BETA - Please test as I am in development with this. It seems stable but I am human and make mistakes.
 
-I have created a debian repo that holds a package to install scripts into the Proxmox VE system that will automatically do all the necessary patching when a one or any of the combo files are changed in the Proxmox VE stream:
+I have created a debian repo that holds a package to install scripts into the Proxmox VE system that will automatically do all the necessary patching when one or any combo of the following files are changed in the Proxmox VE stream:
 
 ```
 /usr/share/pve-manager/js/pvemanagerlib.js    <- From package pve-manager
