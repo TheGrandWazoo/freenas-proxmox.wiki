@@ -19,7 +19,7 @@ apt install freenas-proxmox
 
 Just do your regular upgrade via apt to your system.
 
-You can also do the following to have the automated process run on.
+You can also do one of the following to trigger the process on and existing install.
 
 On Proxmox 5
 ```bash
