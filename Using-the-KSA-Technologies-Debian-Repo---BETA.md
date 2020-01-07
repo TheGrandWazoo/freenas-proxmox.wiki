@@ -34,7 +34,7 @@ On Proxmox 6
 apt reinstall pve-manager pve-docs libpve-storage-perl
 ```
 
-Again, thank you for our support.
+Again, thank you for your support.
 
 If you have any issues, please report them in the 'issues' section.
 
