@@ -14,9 +14,9 @@ I am currently in development to remove this depencancy from the ZFSPoolPlugin.p
     git clone https://github.com/TheGrandWazoo/freenas-proxmox.git
     cd freenas-proxmox
     ```
-1. If you want to use the current stable branch then issue...
+1. If you want to use the current development branch (default) then issue...
     ```
-    git checkout 1.0
+    git checkout master
     ```
 1. If you want to use the current stable branch then issue...
     ```
