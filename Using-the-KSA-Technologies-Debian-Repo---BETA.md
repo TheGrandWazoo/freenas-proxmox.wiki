@@ -1,4 +1,4 @@
-### BETA - Please test as I am in development with this. It seems stable but I am human and make mistakes.
+### Updating the repo and gpg. Should be within a few days.
 
 I have created a debian repo that holds a package to install scripts into the Proxmox VE system that will automatically do all the necessary patching when one or any combo of the following files are changed in the Proxmox VE stream:
 
