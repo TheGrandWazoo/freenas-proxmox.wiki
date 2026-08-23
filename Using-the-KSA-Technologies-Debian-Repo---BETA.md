@@ -1,3 +1,7 @@
+> **⚠️ Superseded.** The `repo.ksatechnologies.com` domain and package described below are no longer active. Current installs use the GitHub Pages apt repo — see the [README Installation section](https://github.com/TheGrandWazoo/freenas-proxmox#installation) for up-to-date `apt` instructions. This page is kept for historical reference only.
+
+---
+
 ### Updating the repo and gpg. Should be within a few days.
 
 I have created a debian repo that holds a package to install scripts into the Proxmox VE system that will automatically do all the necessary patching when one or any combo of the following files are changed in the Proxmox VE stream:

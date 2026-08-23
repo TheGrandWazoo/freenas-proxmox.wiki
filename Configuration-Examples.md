@@ -1,1 +1,1 @@
-# Coming Soon
+See the [Configuration section of the README](https://github.com/TheGrandWazoo/freenas-proxmox#configuration) for the current storage field reference and a keyfile-based API token setup example, and [Getting Started §4](https://github.com/TheGrandWazoo/freenas-proxmox/blob/release/3.x/docs/getting-started.md) for a full walkthrough with screenshots.

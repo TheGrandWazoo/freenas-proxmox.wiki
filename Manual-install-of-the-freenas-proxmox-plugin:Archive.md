@@ -1,3 +1,7 @@
+> **⚠️ Archived.** This describes the original v1.x/v2.x patch-based install, which required SSH keys and patching core Proxmox VE files. The current v3.0 plugin needs none of this — it installs as a normal `.deb` package with no patches, no SSH, and no manual `pvemanagerlib.js`/`ZFSPlugin.pm` edits. See the [README](https://github.com/TheGrandWazoo/freenas-proxmox#installation) for the current install method, or [Migrating from v2.x](https://github.com/TheGrandWazoo/freenas-proxmox/blob/release/3.x/docs/migrating-from-v2.md) if you're upgrading an existing v2.x install. Kept here for historical reference only.
+
+---
+
 Please be aware that this plugin uses the FreeNAS APIs and NOT the ssh/scp interface like the other plugins use, but...
 
 You will still need to configure the SSH connector for listing the ZFS Pools because this is currently being done in a Proxmox module (ZFSPoolPlugin.pm). To configure this please follow the steps at https://pve.proxmox.com/wiki/Storage:_ZFS_over_iSCSI that have to do with SSH between Proxmox VE and FreeNAS. The code segment should start out �mkdir /etc/pve/priv/zfs�.
